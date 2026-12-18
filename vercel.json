@@ -1,0 +1,6 @@
+{
+  "framework": "vite",
+  "buildCommand": "npm run build -- --mode public-demo",
+  "outputDirectory": "dist",
+  "rewrites": [{ "source": "/admin/cuentas", "destination": "/index.html" }]
+}

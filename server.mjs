@@ -10,7 +10,31 @@ import {Server} from 'socket.io'
 import {existsSync,readFileSync,writeFileSync,renameSync} from 'node:fs'
 import {randomUUID as uid} from 'node:crypto'
 import {fileURLToPath} from 'node:url'
-const app=express(), http=createServer(app), io=new Server(http,{maxHttpBufferSize:3000000})
+const allowedOrigins=new Set((process.env.CHAT_ALLOWED_ORIGINS||'').split(',').map(origin=>origin.trim()).filter(Boolean))
+function allowsOrigin(origin,req){
+ if(!origin||allowedOrigins.has(origin))return true
+ try{
+   const parsed=new URL(origin)
+   return ['http:','https:'].includes(parsed.protocol)&&parsed.host===req.headers.host
+ }catch{return false}
+}
+const app=express(), http=createServer(app)
+const io=new Server(http,{maxHttpBufferSize:3000000,
+ cors:{origin:(origin,callback)=>callback(null,allowedOrigins.has(origin))},
+ allowRequest:(req,callback)=>callback(null,allowsOrigin(req.headers.origin,req))
+})
+app.use('/api',(req,res,next)=>{
+ const origin=req.headers.origin
+ if(origin)res.vary('Origin')
+ if(!allowsOrigin(origin,req))return res.status(403).json({error:'Este sitio no está habilitado para usar el servicio de cuentas.'})
+ if(allowedOrigins.has(origin)){
+   res.set('Access-Control-Allow-Origin',origin)
+   res.set('Access-Control-Allow-Methods','POST, OPTIONS')
+   res.set('Access-Control-Allow-Headers','Content-Type')
+ }
+ if(req.method==='OPTIONS')return res.sendStatus(204)
+ next()
+})
 app.use(express.static('dist'))
 app.get('/admin/cuentas',(_req,res)=>res.sendFile(fileURLToPath(new URL('./dist/index.html',import.meta.url))))
 app.use(express.json({limit:'8kb'}))
@@ -345,5 +369,5 @@ io.on('connection',s=>{
  done(result)
  })
 })
-http.listen(process.env.PORT||3100,'127.0.0.1')
+http.listen(process.env.PORT||3100,process.env.CHAT_HOST||'127.0.0.1')
 http.on('listening',()=>console.log('ready'))

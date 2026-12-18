@@ -160,3 +160,4 @@
 .official-announcement h3{overflow-wrap:anywhere}
 .workflow-form p{color:var(--muted);font-size:13px}
 .app[data-theme=dark] .work-form input,.app[data-theme=dark] .work-form select,.app[data-theme=dark] .work-form textarea{color:var(--ink);background:var(--paper);border-color:var(--stroke)}
+.public-demo{--left-panel:245px}.public-demo aside h2{margin:5px 10px 16px}.public-demo-notice{margin:8px 4% 0;padding:10px 12px;background:var(--selected);color:var(--ink);border-radius:8px}.public-demo .composer{display:grid;gap:0}.public-demo textarea{resize:vertical}

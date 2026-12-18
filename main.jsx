@@ -6,10 +6,12 @@ import {MessagesSquare,Megaphone,ClipboardPlus,Smile,SmilePlus,Bold,Italic,BellO
 import WorkspaceTools from './WorkspaceTools.jsx'
 import PersonalNotes from './PersonalNotes.jsx'
 import PersonalTasks from './PersonalTasks.jsx'
+import PublicDemo from './PublicDemo.jsx'
 import {Announcements,WorkflowForm} from './GroupWorkflow.jsx'
 import {ConfirmProvider,useConfirm} from './ConfirmDialog.jsx'
 import './style.css'
-const socket=io({autoConnect:false,auth:{token:sessionStorage.chatSession}})
+const backendOrigin=(import.meta.env.VITE_CHAT_BACKEND_URL||'').trim().replace(/\/+$/,'')
+const socket=io(backendOrigin||undefined,{autoConnect:false,auth:{token:sessionStorage.chatSession}})
 const roles=['agente','supervisor','administrador']
 const presenceLabels={available:'Disponible',busy:'Ocupado',dnd:'No molestar',away:'Ausente',invisible:'Invisible',offline:'Desconectado'}
 const presenceIcons={available:Check,dnd:Minus,away:Moon}
@@ -60,7 +62,7 @@ function AccountForm({onLogin}){
    setBusy(true)
    setError('')
    try{
-     const response=await fetch('/api/cuenta',{method:'POST',headers:{'Content-Type':'application/json'},
+     const response=await fetch(backendOrigin+'/api/cuenta',{method:'POST',headers:{'Content-Type':'application/json'},
        body:JSON.stringify({...details,legacy:register?localStorage.token:undefined})})
      const isJson=(response.headers.get('content-type')||'').includes('application/json')
      if(response.status===404||response.status===405||(!isJson&&response.ok)){
@@ -910,7 +912,9 @@ function App(){
  <button className="primary">{modal==='Nuevo chat'?'Crear grupo':modal==='Mi perfil'?'Guardar':'Enviar invitación'}</button></form>}
  {['Personas','Participantes'].includes(modal)&&<><h4>{modal==='Personas'?'Directorio interno':'Integrantes'}</h4>{(modal==='Participantes'?people:users).map(u=><div className="person row" key={u.id}>{avatar(u)}{u.name}<small>{u.demo?'Ejemplo':u.id===me?'Vos':u.online?(presenceLabels[u.presence]||'Disponible'):'Desconectado'}</small></div>)}</>}</>}</div></div>}
  </div>}
-createRoot(document.querySelector('#root')).render(<ConfirmProvider><App/></ConfirmProvider>)
+createRoot(document.querySelector('#root')).render(
+ import.meta.env.MODE==='public-demo'?<PublicDemo/>:<ConfirmProvider><App/></ConfirmProvider>
+)
 import './layout.css'
 import './chat-polish.css'
 
