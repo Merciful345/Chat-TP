@@ -1,0 +1,9 @@
+﻿{
+  "actions": ["allow", "warn", "block", "block", "block"],
+  "disabledCategories": [],
+  "exceptions": [],
+  "auditFrom": 2,
+  "alertFrom": 4,
+  "retentionDays": 30,
+  "maxRecords": 5000
+}

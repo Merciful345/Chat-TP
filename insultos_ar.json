@@ -1,0 +1,3155 @@
+[
+  {
+    "id": "ar-1",
+    "base": "boludo",
+    "variants": [
+      "boluda",
+      "boludito",
+      "boludita",
+      "boludazo",
+      "boludazos",
+      "bolu",
+      "bld",
+      "blda",
+      "bludo",
+      "boludas",
+      "boludos"
+    ],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-2",
+    "base": "pelotudo",
+    "variants": [
+      "pelotuda",
+      "pelotudito",
+      "pelotudita",
+      "pelotudazo",
+      "pelotudazos",
+      "pelotu",
+      "pltd",
+      "peltudo",
+      "pelotudos",
+      "pelotudas"
+    ],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-3",
+    "base": "idiota",
+    "variants": [
+      "idiotita",
+      "idi0ta",
+      "id10ta"
+    ],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-4",
+    "base": "imbécil",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-5",
+    "base": "imbécila",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-6",
+    "base": "imb",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-7",
+    "base": "imb3cil",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-8",
+    "base": "estúpido",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-9",
+    "base": "estúpida",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-10",
+    "base": "estupidito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-11",
+    "base": "stupido",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-12",
+    "base": "tarado",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-13",
+    "base": "tarada",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-14",
+    "base": "taradito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-15",
+    "base": "tard0",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-16",
+    "base": "gilipollas",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-17",
+    "base": "gilipolla",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-18",
+    "base": "gilipoyas",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-19",
+    "base": "pajero",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-20",
+    "base": "pajera",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-21",
+    "base": "pajerito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-22",
+    "base": "pajerazo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-23",
+    "base": "pjro",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-24",
+    "base": "paj3ro",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-25",
+    "base": "sorete",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-26",
+    "base": "soretito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-27",
+    "base": "soreton",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-28",
+    "base": "sor3te",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-29",
+    "base": "pelmazo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-30",
+    "base": "pelma",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-31",
+    "base": "gilazo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-32",
+    "base": "gilastrún",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-33",
+    "base": "gilún",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-34",
+    "base": "cornudo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-35",
+    "base": "cornuda",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-36",
+    "base": "cornu",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-37",
+    "base": "cornudazo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-38",
+    "base": "cagón",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-39",
+    "base": "cagona",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-40",
+    "base": "c4gon",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-41",
+    "base": "caradura",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-42",
+    "base": "cararota",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-43",
+    "base": "chupamedias",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-44",
+    "base": "chupapijas",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-45",
+    "base": "chupapija",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-46",
+    "base": "chpp",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-47",
+    "base": "cometravas",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-48",
+    "base": "cometrava",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-49",
+    "base": "culiado",
+    "variants": [
+      "culiao",
+      "culiá",
+      "culiau",
+      "qliao",
+      "qlia",
+      "ql"
+    ],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-50",
+    "base": "conchudo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-51",
+    "base": "conchuda",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-52",
+    "base": "conchudito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-53",
+    "base": "cnchudo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-54",
+    "base": "puto",
+    "variants": [
+      "puta",
+      "putas",
+      "putito",
+      "putazo",
+      "put0",
+      "pt0"
+    ],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-55",
+    "base": "hdp",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-56",
+    "base": "hdmp",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-57",
+    "base": "hijoputa",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-58",
+    "base": "hdelp",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-59",
+    "base": "malparido",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-60",
+    "base": "malparida",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-61",
+    "base": "mogólico",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-62",
+    "base": "mogo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-63",
+    "base": "mogolika",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-64",
+    "base": "mongólico",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-65",
+    "base": "maricón",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-66",
+    "base": "marica",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-67",
+    "base": "maric0n",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-68",
+    "base": "papanatas",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-69",
+    "base": "papanata",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-70",
+    "base": "otario",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-71",
+    "base": "otaria",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-72",
+    "base": "mamerto",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-73",
+    "base": "mamerta",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-74",
+    "base": "mamertazo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-75",
+    "base": "bobazo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-76",
+    "base": "fracasado",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-77",
+    "base": "fracasada",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-78",
+    "base": "fracasadito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-79",
+    "base": "mamarracho",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-80",
+    "base": "mamarracha",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-81",
+    "base": "picapleitos",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-82",
+    "base": "picapleito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-83",
+    "base": "mierda",
+    "variants": [
+      "mierd4",
+      "m13rda",
+      "mrd",
+      "mrda"
+    ],
+    "category": "insulto",
+    "severity": 1,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-84",
+    "base": "lcdtm",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-85",
+    "base": "lctm",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-86",
+    "base": "lcdt",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-87",
+    "base": "lcdth",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-88",
+    "base": "lcth",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-89",
+    "base": "lpqtp",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-90",
+    "base": "lptqtp",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-91",
+    "base": "lpm",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-92",
+    "base": "lptm",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-93",
+    "base": "hd1000p",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-94",
+    "base": "hdrmp",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-95",
+    "base": "mchu",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-96",
+    "base": "cmlp",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-97",
+    "base": "chpmlp",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-98",
+    "base": "chpmuh",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-99",
+    "base": "lrpm",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-100",
+    "base": "nrlp",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-101",
+    "base": "dddj",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-102",
+    "base": "alv",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-103",
+    "base": "chantún",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-104",
+    "base": "ortiva",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-105",
+    "base": "ortiba",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-106",
+    "base": "garca",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-107",
+    "base": "ladri",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-108",
+    "base": "bagarto",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-109",
+    "base": "bagayo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-110",
+    "base": "lamebotas",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-111",
+    "base": "subnormal",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-112",
+    "base": "trolo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-113",
+    "base": "trola",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-114",
+    "base": "salame",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-115",
+    "base": "salamín",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-116",
+    "base": "gil",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-117",
+    "base": "gila",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-118",
+    "base": "pendejo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-119",
+    "base": "pendeja",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-120",
+    "base": "pendejito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-121",
+    "base": "pendejazo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-122",
+    "base": "pndjo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-123",
+    "base": "forro",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-124",
+    "base": "forra",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-125",
+    "base": "forrito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-126",
+    "base": "forrazo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-127",
+    "base": "f0rro",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-128",
+    "base": "papafrita",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-129",
+    "base": "papafritas",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-130",
+    "base": "corneta",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-131",
+    "base": "infeliz",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-132",
+    "base": "infelices",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-133",
+    "base": "inútil",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-134",
+    "base": "inútiles",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-135",
+    "base": "inutilito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-136",
+    "base": "inepto",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-137",
+    "base": "inepta",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-138",
+    "base": "in3pto",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-139",
+    "base": "retrasado",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-140",
+    "base": "retrasada",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-141",
+    "base": "retr4sado",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-142",
+    "base": "retardado",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-143",
+    "base": "basura",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-144",
+    "base": "basurita",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-145",
+    "base": "basur4",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-146",
+    "base": "escoria",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-147",
+    "base": "rata",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-148",
+    "base": "ratón",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-149",
+    "base": "ratonazo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-150",
+    "base": "ratita",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-151",
+    "base": "gato",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-152",
+    "base": "gatito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-153",
+    "base": "fantasma",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-154",
+    "base": "fantasmín",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-155",
+    "base": "capullo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-156",
+    "base": "capuyo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-157",
+    "base": "zapallo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-158",
+    "base": "zapallito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-159",
+    "base": "pancho",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-160",
+    "base": "panchito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-161",
+    "base": "marmota",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-162",
+    "base": "marmotita",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-163",
+    "base": "bobo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-164",
+    "base": "boba",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-165",
+    "base": "bobito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-166",
+    "base": "burro",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-167",
+    "base": "burra",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-168",
+    "base": "burrito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-169",
+    "base": "bestia",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-170",
+    "base": "ridículo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-171",
+    "base": "ridícula",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-172",
+    "base": "miserable",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-173",
+    "base": "asqueroso",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-174",
+    "base": "asquerosa",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-175",
+    "base": "asquerosito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-176",
+    "base": "inservible",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-177",
+    "base": "inservibles",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-178",
+    "base": "impresentable",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-179",
+    "base": "impresentables",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-180",
+    "base": "payaso",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-181",
+    "base": "payasa",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-182",
+    "base": "payasito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-183",
+    "base": "ñoqui",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-184",
+    "base": "ñoki",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-185",
+    "base": "ñoquito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-186",
+    "base": "ordinario",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-187",
+    "base": "ordinaria",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-188",
+    "base": "bruto",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-189",
+    "base": "bruta",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-190",
+    "base": "brutito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-191",
+    "base": "achilata",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-192",
+    "base": "opa",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-193",
+    "base": "opita",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-194",
+    "base": "pavote",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-195",
+    "base": "chanta",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-196",
+    "base": "trucho",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-197",
+    "base": "croto",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-198",
+    "base": "atorrante",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-199",
+    "base": "buchón",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-200",
+    "base": "botón",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-201",
+    "base": "vigilante",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-202",
+    "base": "cagador",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-203",
+    "base": "ladronzuelo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-204",
+    "base": "comilón",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-205",
+    "base": "cachivache",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-206",
+    "base": "alcornoque",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-207",
+    "base": "lacra",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-208",
+    "base": "parásito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-209",
+    "base": "ñato",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-210",
+    "base": "fanfarrón",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-211",
+    "base": "vendido",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-212",
+    "base": "arrastrado",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-213",
+    "base": "tortillera",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-214",
+    "base": "bolita",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-215",
+    "base": "simio",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-216",
+    "base": "zorra",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-217",
+    "base": "machito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-218",
+    "base": "termo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-219",
+    "base": "papa frita",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-220",
+    "base": "cara dura",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "direct"
+  },
+  {
+    "id": "ar-221",
+    "base": "gil de goma",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-222",
+    "base": "gil de cuarta",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-223",
+    "base": "salame de mierda",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-224",
+    "base": "chupa medias",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-225",
+    "base": "chupa pijas",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-226",
+    "base": "come travas",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-227",
+    "base": "hijo d puta",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-228",
+    "base": "mal parido",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-229",
+    "base": "escoria humana",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-230",
+    "base": "tremendo pancho",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-231",
+    "base": "bestia bruta",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-232",
+    "base": "concha de tu madre",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-233",
+    "base": "concha de tu hermana",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-234",
+    "base": "alc dtm",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-235",
+    "base": "andate a la cdtm",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-236",
+    "base": "andate a cagar",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-237",
+    "base": "a la mrda",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-238",
+    "base": "me chupa un huevo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-239",
+    "base": "me chupa 1 huevo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-240",
+    "base": "chupame la pija",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-241",
+    "base": "chupame un huevo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-242",
+    "base": "comeme los huevos",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-243",
+    "base": "comeme los hvs",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-244",
+    "base": "la reputa madre",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-245",
+    "base": "cerra el orto",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-246",
+    "base": "cerra el culo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-247",
+    "base": "cerra el pico",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-248",
+    "base": "metetelo en el orto",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-249",
+    "base": "que te den por culo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-250",
+    "base": "q t den x culo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-251",
+    "base": "tomatelas",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-252",
+    "base": "tomatela",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-253",
+    "base": "no rompas las pelotas",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-254",
+    "base": "dejame de joder",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-255",
+    "base": "que carajo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 1,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-256",
+    "base": "q carajo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 1,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-257",
+    "base": "q krajo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 1,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-258",
+    "base": "que verga",
+    "variants": [],
+    "category": "insulto",
+    "severity": 1,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-259",
+    "base": "q vrg",
+    "variants": [],
+    "category": "insulto",
+    "severity": 1,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-260",
+    "base": "q verg4",
+    "variants": [],
+    "category": "insulto",
+    "severity": 1,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-261",
+    "base": "a la verga",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-262",
+    "base": "a la vrg",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-263",
+    "base": "cara de culo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-264",
+    "base": "cara d culo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-265",
+    "base": "cara de verga",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-266",
+    "base": "cara d vrg",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-267",
+    "base": "cabeza de tacho",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-268",
+    "base": "cabeza d tacho",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-269",
+    "base": "cabeza de termo",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-270",
+    "base": "cara de piedra",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-271",
+    "base": "cara d piedra",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-272",
+    "base": "pedazo de inutil",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-273",
+    "base": "pedazo d inutil",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-274",
+    "base": "muerto de hambre",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-275",
+    "base": "don nadie",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-276",
+    "base": "cuatro de copas",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-277",
+    "base": "no servis para nada",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-278",
+    "base": "das lastima",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-279",
+    "base": "sos un desperdicio de persona",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-280",
+    "base": "nadie te soporta",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-281",
+    "base": "no te da la cabeza",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-282",
+    "base": "tenes dos neuronas",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-283",
+    "base": "usa el cerebro",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-284",
+    "base": "no vales nada",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-285",
+    "base": "sos una verguenza",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-286",
+    "base": "no se como te contrataron",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-287",
+    "base": "sos un error de la naturaleza",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-288",
+    "base": "das asco",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-289",
+    "base": "no sabes hacer nada bien",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-290",
+    "base": "no estas a la altura",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-291",
+    "base": "que poco inteligente que sos",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-292",
+    "base": "sos un fracaso",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-293",
+    "base": "aprende a leer",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-294",
+    "base": "sos asi o te haces",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-295",
+    "base": "te cuesta pensar",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-296",
+    "base": "quien te crees que sos",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-297",
+    "base": "haces perder el tiempo a todos",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-298",
+    "base": "callate la boca",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-299",
+    "base": "ojala te mueras",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-300",
+    "base": "matate",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-301",
+    "base": "nadie te quiere",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-302",
+    "base": "sos una basura",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-303",
+    "base": "sos una carga",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-304",
+    "base": "todos se rien de vos",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-305",
+    "base": "nadie te quiere aca",
+    "variants": [],
+    "category": "hostigamiento",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-306",
+    "base": "mogólico",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-307",
+    "base": "mogo",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-308",
+    "base": "mogolika",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-309",
+    "base": "mongólico",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-310",
+    "base": "subnormal",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-311",
+    "base": "retrasado mental",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-312",
+    "base": "maricón",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-313",
+    "base": "marica",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-314",
+    "base": "maric0n",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-315",
+    "base": "trolo",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-316",
+    "base": "paraguayo de mierda",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-317",
+    "base": "peruano de mierda",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-318",
+    "base": "negro de mierda",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-319",
+    "base": "mono de mierda",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-320",
+    "base": "gordo de mierda",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-321",
+    "base": "gordo desagradable",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-322",
+    "base": "enano deforme",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-323",
+    "base": "villero de mierda",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-324",
+    "base": "pobre de mierda",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-325",
+    "base": "cometravas",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-326",
+    "base": "come travas",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-327",
+    "base": "cometrava",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-328",
+    "base": "volve a tu pais",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-329",
+    "base": "sucio inmigrante",
+    "variants": [],
+    "category": "discriminación",
+    "severity": 3,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-330",
+    "base": "te voy a matar",
+    "variants": [],
+    "category": "amenaza",
+    "severity": 4,
+    "patterns": [
+      "(?:^| )te (?:voy a|vamos a) (?:matar|golpear|lastimar|romper la cara|pegar)(?: |$)"
+    ],
+    "context": "any"
+  },
+  {
+    "id": "ar-331",
+    "base": "te vamos a matar",
+    "variants": [],
+    "category": "amenaza",
+    "severity": 4,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-332",
+    "base": "te voy a golpear",
+    "variants": [],
+    "category": "amenaza",
+    "severity": 4,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-333",
+    "base": "te voy a lastimar",
+    "variants": [],
+    "category": "amenaza",
+    "severity": 4,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-334",
+    "base": "te matare",
+    "variants": [],
+    "category": "amenaza",
+    "severity": 4,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-335",
+    "base": "te golpeare",
+    "variants": [],
+    "category": "amenaza",
+    "severity": 4,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-336",
+    "base": "te voy a romper la cara",
+    "variants": [],
+    "category": "amenaza",
+    "severity": 4,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-337",
+    "base": "te voy a pegar",
+    "variants": [],
+    "category": "amenaza",
+    "severity": 4,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-338",
+    "base": "te voy a hacer daño",
+    "variants": [],
+    "category": "amenaza",
+    "severity": 4,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-339",
+    "base": "te voy a buscar y te voy a romper la cara",
+    "variants": [],
+    "category": "amenaza",
+    "severity": 4,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-340",
+    "base": "hija de puta",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-341",
+    "base": "putas",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-342",
+    "base": "pajeras",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-343",
+    "base": "cuchuflito",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-344",
+    "base": "salame con patas",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  },
+  {
+    "id": "ar-345",
+    "base": "opa de mierda",
+    "variants": [],
+    "category": "insulto",
+    "severity": 2,
+    "patterns": [],
+    "context": "any"
+  }
+]
