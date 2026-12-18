@@ -62,8 +62,17 @@ function AccountForm({onLogin}){
    try{
      const response=await fetch('/api/cuenta',{method:'POST',headers:{'Content-Type':'application/json'},
        body:JSON.stringify({...details,legacy:register?localStorage.token:undefined})})
+     const isJson=(response.headers.get('content-type')||'').includes('application/json')
+     if(response.status===404||response.status===405||(!isJson&&response.ok)){
+       setError('Esta dirección muestra el chat, pero no tiene configurado el servicio de cuentas.')
+       return
+     }
+     if(!isJson){
+       setError('El servicio de cuentas no respondió correctamente.')
+       return
+     }
      const result=await response.json()
-     if(!response.ok){setError(result.error);return}
+     if(!response.ok){setError(result.error||'No se pudo iniciar sesión.');return}
      if(register)localStorage.removeItem('token')
      onLogin(result.token)
    }catch{setError('No se pudo conectar con el servidor.')}

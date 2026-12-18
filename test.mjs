@@ -18,7 +18,9 @@ async function account(email,code){
 }
 const adminToken=await account('admin@example.test','test-bootstrap-only')
 const admin=io(origin,{auth:{token:adminToken}})
-await new Promise(resolve=>admin.once('connect',resolve))
+const initial=await new Promise(resolve=>admin.once('data',resolve))
+if(initial.users.some(user=>user.demo)||initial.messages.length||initial.rooms.length!==1)throw Error('Datos de ejemplo en un chat nuevo')
+const rateRoom=await admin.timeout(2000).emitWithAck('action',{type:'room',text:'Operaciones de prueba',visibility:'public'})
 const code=await admin.timeout(2000).emitWithAck('action',{type:'invite',text:'agente'})
 const agentToken=await account('agent@example.test',code)
 const supervisorCode=await admin.timeout(2000).emitWithAck('action',{type:'invite',text:'supervisor'})
@@ -33,12 +35,12 @@ try{
  await admin.timeout(2000).emitWithAck('action',{type:'role',to:snapshot.me,text:'agente'})
  if((await send({type:'dm',to:agentId})).error!=='direct_disabled')throw Error('Agente puede crear un privado')
  if(await send({type:'workspaceOverview'})!==false)throw Error('Métricas accesibles sin permiso')
- if(await send({type:'send',room:'1',text:'Consulta operativa'})!==true)throw Error('Agente no pudo escribir en el grupo')
- if((await send({type:'send',room:'1',text:'CONSULTA  OPERATIVA'})).error!=='send_repeat')throw Error('Se aceptó un duplicado')
+ if(await send({type:'send',room:rateRoom,text:'Consulta operativa'})!==true)throw Error('Agente no pudo escribir en el grupo')
+ if((await send({type:'send',room:rateRoom,text:'CONSULTA  OPERATIVA'})).error!=='send_repeat')throw Error('Se aceptó un duplicado')
  for(let i=0;i<11;i++){
-   if(await send({type:'send',room:'1',text:'Seguimiento de prueba '+i})!==true)throw Error('El límite rechazó un envío permitido')
+   if(await send({type:'send',room:rateRoom,text:'Seguimiento de prueba '+i})!==true)throw Error('El límite rechazó un envío permitido')
  }
- if((await send({type:'send',room:'1',text:'Seguimiento adicional'})).error!=='send_rate')throw Error('Se excedió el límite de ráfaga')
+ if((await send({type:'send',room:rateRoom,text:'Seguimiento adicional'})).error!=='send_rate')throw Error('Se excedió el límite de ráfaga')
 }finally{second.close();admin.close()}
 let a=await b.newPage(),c=await b.newPage({viewport:{width:390,height:844}})
 await a.addInitScript(token=>sessionStorage.chatSession=token,adminToken)

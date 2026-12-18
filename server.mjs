@@ -3,6 +3,7 @@ import {classifyToxicity} from './toxicity.mjs'
 import {openAudit} from './moderation-audit.mjs'
 import {installAccounts} from './accounts.mjs'
 import {applyWorkspace,workspaceFor} from './workspace-tools.mjs'
+import {removeSeedData} from './seed-cleanup.mjs'
 import express from 'express'
 import {createServer} from 'node:http'
 import {Server} from 'socket.io'
@@ -15,30 +16,16 @@ app.get('/admin/cuentas',(_req,res)=>res.sendFile(fileURLToPath(new URL('./dist/
 app.use(express.json({limit:'8kb'}))
 const file=process.env.CHAT_FILE||'chat.json'
 const audit=openAudit(process.env.MODERATION_LOG||file+'.moderation.json')
-const names=['Lucía Fernández','Martín Ríos','Sofía Díaz','Diego López','Valentina Ruiz']
-const now=Date.now()
 const db=existsSync(file)?JSON.parse(readFileSync(file)): {
- users:names.map((name,i)=>({id:String(i),name,demo:true})),
- rooms:['Equipo General','Operaciones','Capacitación','Soporte IT','Cafetería'].map((name,i)=>({id:String(i),name})),
+ users:[],
+ rooms:[{id:'0',name:'Equipo General'}],
  messages:[]}
+if(removeSeedData(db))persist()
 const {rooms,users,messages}=db
 db.personal??={}
 db.workspace??=[]
 db.personalNotes??={}
 db.personalTasks??={}
-function add(room,author,text,mins=0,extra={}){
- messages.push({id:uid(),room,author,text,time:now-mins*60000,reactions:{},...extra})
-}
-if(!existsSync(file)){
- add('4','4','¿Quién se suma al café? ☕',215)
- add('3','3','Ya está disponible la actualización.',145)
- add('2','2','Les comparto el material del taller.',103)
- add('1','1','Turnos confirmados para mañana ✅',67)
- add('0','0','¡Buen día, equipo! 👋 ¿Cómo vienen con el cierre semanal?',48,{reactions:{'👋':['1','2']}})
- add('0','1','¡Buenas! Ya terminé el informe de operaciones. Lo revisamos en la reunión.',41)
- add('0','2','Les dejo la invitación para que la tengan a mano.',30,{event:{title:'Reunión de equipo',start:new Date(now+86400000).setHours(10,0,0,0),minutes:30},votes:{1:'Sí',2:'Sí'}})
- add('0','4','¡Perfecto! Ahí estaré 🙌',12,{reactions:{'❤️':['2']}})
-}
 const can=(r,id)=>r&&(!r.members||r.members.includes(id))
 const typingBySocket=new Map()
 function broadcastTyping(roomId){
